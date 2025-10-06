@@ -1,0 +1,5 @@
+{
+  "name": "Migration Hub",
+  "description": "A modern, user-friendly web application for managing and executing complex data migrations from various sources. It features a step-by-step wizard, real-time progress tracking, and robust validation and error handling.",
+  "requestFramePermissions": []
+}
